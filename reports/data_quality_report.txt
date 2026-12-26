@@ -1,0 +1,25 @@
+DAY 1 – DATA QUALITY REPORT
+Project: Bluestock Fintech – Mutual Fund Data Analysis
+
+1. Dataset Ingestion
+- Successfully loaded 10 original CSV datasets.
+- Successfully fetched NAV data for 6 mutual fund schemes using the MFAPI.
+- Total CSV files available in data/raw: 16.
+
+2. Fund Master Analysis
+- Total records: 40
+- Unique fund houses: 10
+- Unique categories: 2
+- Unique sub-categories: 12
+- Unique risk categories: 5
+
+3. AMFI Code Validation
+- AMFI codes in Fund Master: 40
+- AMFI codes in NAV History: 40
+- Missing AMFI codes: 0
+- Validation Status: PASSED
+
+4. Conclusion
+All 40 AMFI codes in Fund Master were found in NAV History. No missing AMFI codes were identified.
+
+Day 1 data ingestion and validation completed successfully.
